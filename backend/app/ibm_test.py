@@ -1,0 +1,30 @@
+import os
+from dotenv import load_dotenv
+from ibm_watsonx_ai import Credentials
+from ibm_watsonx_ai.foundation_models import ModelInference
+
+load_dotenv()
+
+print("Project ID:", os.getenv("IBM_PROJECT_ID"))
+
+credentials = Credentials(
+    url=os.getenv("IBM_URL"),
+    api_key=os.getenv("IBM_API_KEY")
+)
+
+model = ModelInference(
+    model_id="meta-llama/llama-3-3-70b-instruct",
+    credentials=credentials,
+    project_id=os.getenv("IBM_PROJECT_ID"),
+)
+
+response = model.generate_text(
+    prompt="Introduce yourself in one sentence.",
+    params={
+        "max_new_tokens": 50,
+        "temperature": 0.7,
+    },
+)
+
+print("\nIBM Response:\n")
+print(response)

@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Startup India Seed Fund Scheme",
+    "category": "AI Startup",
+    "amount": "₹20 Lakhs",
+    "match": "92%",
+    "deadline": "31 Dec 2026",
+    "eligibility": "DPIIT recognized startup up to 2 years old.",
+    "documents": ["Business Plan", "Pitch Deck", "DPIIT Certificate"]
+  },
+  {
+    "id": 2,
+    "title": "Healthcare Innovation Grant",
+    "category": "Healthcare",
+    "amount": "₹30 Lakhs",
+    "match": "96%",
+    "deadline": "15 Nov 2026",
+    "eligibility": "Healthcare startup with prototype or MVP.",
+    "documents": ["Prototype Details", "Business Plan"]
+  },
+  {
+    "id": 3,
+    "title": "Women Entrepreneur Scheme",
+    "category": "Women Entrepreneurship",
+    "amount": "₹25 Lakhs",
+    "match": "94%",
+    "deadline": "20 Oct 2026",
+    "eligibility": "Women-led startup registered in India.",
+    "documents": ["Founder Details", "Business Registration"]
+  },
+  {
+    "id": 4,
+    "title": "Agriculture Technology Mission",
+    "category": "Agriculture",
+    "amount": "₹18 Lakhs",
+    "match": "90%",
+    "deadline": "10 Jan 2027",
+    "eligibility": "AgriTech startup with innovative solution.",
+    "documents": ["Business Plan", "Technology Overview"]
+  },
+  {
+    "id": 5,
+    "title": "Climate Tech Accelerator",
+    "category": "Climate Tech",
+    "amount": "₹40 Lakhs",
+    "match": "95%",
+    "deadline": "28 Feb 2027",
+    "eligibility": "Startup solving climate or sustainability challenges.",
+    "documents": ["Pitch Deck", "Impact Assessment"]
+  },
+  {
+    "id": 6,
+    "title": "Student Innovation Fund",
+    "category": "Student Startup",
+    "amount": "₹10 Lakhs",
+    "match": "91%",
+    "deadline": "15 Aug 2026",
+    "eligibility": "Student founders from recognized institutions.",
+    "documents": ["Student ID", "Project Proposal"]
+  },
+  {
+    "id": 7,
+    "title": "FinTech Innovation Challenge",
+    "category": "FinTech",
+    "amount": "₹35 Lakhs",
+    "match": "93%",
+    "deadline": "5 Dec 2026",
+    "eligibility": "FinTech startup with working MVP.",
+    "documents": ["Pitch Deck", "Financial Model"]
+  },
+  {
+    "id": 8,
+    "title": "DeepTech Research Grant",
+    "category": "Deep Tech",
+    "amount": "₹50 Lakhs",
+    "match": "97%",
+    "deadline": "18 Mar 2027",
+    "eligibility": "Deep technology startup with R&D focus.",
+    "documents": ["Research Proposal", "Prototype Details"]
+  },
+  {
+    "id": 9,
+    "title": "Smart Manufacturing Grant",
+    "category": "Manufacturing",
+    "amount": "₹22 Lakhs",
+    "match": "89%",
+    "deadline": "30 Nov 2026",
+    "eligibility": "Manufacturing startup using Industry 4.0.",
+    "documents": ["Factory Plan", "Business Proposal"]
+  },
+  {
+    "id": 10,
+    "title": "EdTech Startup Mission",
+    "category": "Education",
+    "amount": "₹15 Lakhs",
+    "match": "90%",
+    "deadline": "1 Oct 2026",
+    "eligibility": "Education technology startup.",
+    "documents": ["Business Plan", "Demo Video"]
+  },
+  {
+    "id": 11,
+    "title": "BioTech Ignition Grant",
+    "category": "Biotechnology",
+    "amount": "₹45 Lakhs",
+    "match": "95%",
+    "deadline": "20 Jan 2027",
+    "eligibility": "Biotechnology startup with validated research.",
+    "documents": ["Research Report", "Lab Validation"]
+  },
+  {
+    "id": 12,
+    "title": "Rural Innovation Fund",
+    "category": "Rural Development",
+    "amount": "₹12 Lakhs",
+    "match": "88%",
+    "deadline": "15 Dec 2026",
+    "eligibility": "Startup solving rural problems.",
+    "documents": ["Impact Report", "Business Plan"]
+  },
+  {
+    "id": 13,
+    "title": "Cybersecurity Innovation Grant",
+    "category": "Cybersecurity",
+    "amount": "₹28 Lakhs",
+    "match": "94%",
+    "deadline": "25 Nov 2026",
+    "eligibility": "Cybersecurity startup with MVP.",
+    "documents": ["Security Architecture", "Pitch Deck"]
+  },
+  {
+    "id": 14,
+    "title": "AI for Social Good Fund",
+    "category": "Artificial Intelligence",
+    "amount": "₹32 Lakhs",
+    "match": "96%",
+    "deadline": "12 Feb 2027",
+    "eligibility": "AI startup addressing social challenges.",
+    "documents": ["AI Model Overview", "Impact Report"]
+  },
+  {
+    "id": 15,
+    "title": "Women in STEM Grant",
+    "category": "Women Entrepreneurship",
+    "amount": "₹18 Lakhs",
+    "match": "93%",
+    "deadline": "30 Jan 2027",
+    "eligibility": "Women founders in STEM sectors.",
+    "documents": ["Founder Profile", "Project Proposal"]
+  }
+]
